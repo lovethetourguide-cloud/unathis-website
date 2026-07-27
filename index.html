@@ -2,10 +2,97 @@
 <html lang="en">
 
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Unathi's Reliable Catering Equipment</title>
+<!-- ========================================= -->
+<!-- BASIC METADATA -->
+<!-- ========================================= -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+content="Affordable catering equipment hire in Gqeberha. Gas stoves, chairs, cookware, event packages and catering equipment for weddings, funerals, birthdays, church functions and corporate events.">
+
+<meta name="keywords"
+content="catering equipment hire, catering equipment, gas stove hire, chair hire, pot hire, catering rentals, event hire, Gqeberha, Port Elizabeth, Nelson Mandela Bay">
+
+<meta name="author"
+content="Unathi's Reliable Catering Equipment">
+
+<meta name="robots"
+content="index, follow">
+
+<meta name="theme-color"
+content="#111111">
+
+<title>Unathi's Reliable Catering Equipment | Catering Equipment Hire in Gqeberha</title>
+
+<!-- ========================================= -->
+<!-- OPEN GRAPH -->
+<!-- ========================================= -->
+
+<meta property="og:type"
+content="website">
+
+<meta property="og:title"
+content="Unathi's Reliable Catering Equipment">
+
+<meta property="og:description"
+content="Reliable catering equipment hire for weddings, funerals, birthdays, church functions and corporate events throughout Nelson Mandela Bay.">
+
+<meta property="og:image"
+content="images/hero-logo.png">
+
+<meta property="og:locale"
+content="en_ZA">
+
+<meta property="og:site_name"
+content="Unathi's Reliable Catering Equipment">
+
+<!-- Add your domain later -->
+<meta property="og:url"
+content="https://www.yourdomain.co.za">
+
+<!-- ========================================= -->
+<!-- TWITTER/X -->
+<!-- ========================================= -->
+
+<meta name="twitter:card"
+content="summary_large_image">
+
+<meta name="twitter:title"
+content="Unathi's Reliable Catering Equipment">
+
+<meta name="twitter:description"
+content="Affordable catering equipment hire in Gqeberha.">
+
+<meta name="twitter:image"
+content="images/hero-logo.png">
+
+<!-- ========================================= -->
+<!-- STRUCTURED DATA -->
+<!-- ========================================= -->
+
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"LocalBusiness",
+"name":"Unathi's Reliable Catering Equipment",
+"description":"Reliable catering equipment hire for every occasion.",
+"telephone":"+27 79 962 4107",
+"email":"unathisatsha7@gmail.com",
+"address":{
+"@type":"PostalAddress",
+"addressLocality":"Gqeberha",
+"addressRegion":"Eastern Cape",
+"addressCountry":"ZA"
+},
+"areaServed":"Nelson Mandela Bay",
+"image":"images/hero-logo.png"
+}
+</script>
 
 <style>
 
@@ -21,6 +108,26 @@ RESET
 
 html{
     scroll-behavior:smooth;
+}
+
+/*======================================================
+ACCESSIBILITY
+======================================================*/
+
+.skip-link{
+    position:absolute;
+    left:-9999px;
+    top:auto;
+}
+
+.skip-link:focus{
+    left:20px;
+    top:20px;
+    background:#DCCBB0;
+    color:#111;
+    padding:12px 18px;
+    border-radius:8px;
+    z-index:9999;
 }
 
 /*======================================================
@@ -106,7 +213,6 @@ INTRO
     color:#bbb;
     font-size:1.1rem;
 }
-
 /*======================================================
 CARD
 ======================================================*/
@@ -196,7 +302,7 @@ footer a:hover{
     color:#ffffff;
     text-decoration:underline;
 }
-    
+
 </style>
 
 </head>
@@ -204,29 +310,51 @@ footer a:hover{
 <body>
 
 <!-- ========================================= -->
+<!-- ACCESSIBILITY -->
+<!-- ========================================= -->
+
+<a href="#main-content" class="skip-link">
+Skip to main content
+</a>
+
+<!-- ========================================= -->
 <!-- HERO -->
 <!-- ========================================= -->
 
-<header class="hero">
+<header class="hero" role="banner">
 
 <img
 class="hero-logo"
 src="images/hero-logo.png"
-alt="Unathi's Reliable Catering Equipment">
+alt="Unathi's Reliable Catering Equipment logo"
+loading="eager">
 
-<a href="#packages" class="browse">
+<a
+href="#packages"
+class="browse"
+aria-label="Browse catering equipment packages">
 Browse Equipment
 </a>
 
 </header>
 
 <!-- ========================================= -->
+<!-- MAIN -->
+<!-- ========================================= -->
+
+<main id="main-content">
+
+<!-- ========================================= -->
 <!-- INTRO -->
 <!-- ========================================= -->
 
-<section class="intro">
+<section
+class="intro"
+aria-labelledby="intro-heading">
 
-<h1>Reliable Catering Equipment</h1>
+<h1 id="intro-heading">
+Reliable Catering Equipment
+</h1>
 
 <p>
 
@@ -243,13 +371,16 @@ throughout Nelson Mandela Bay.
 <!-- PACKAGES -->
 <!-- ========================================= -->
 
-<section id="packages">
+<section
+id="packages"
+aria-label="Catering Equipment Packages">
 
 <div class="card">
 
 <img
 src="images/package1.jpg"
-alt="Weekend Package">
+alt="Weekend catering equipment hire package including gas equipment"
+loading="lazy">
 
 </div>
 
@@ -257,7 +388,8 @@ alt="Weekend Package">
 
 <img
 src="images/package2.jpg"
-alt="Main Package">
+alt="Main catering equipment hire package with gas stove, pots and kettle"
+loading="lazy">
 
 </div>
 
@@ -265,7 +397,8 @@ alt="Main Package">
 
 <img
 src="images/chairs.jpg"
-alt="Chair Hire">
+alt="Commercial plastic chairs available for hire"
+loading="lazy">
 
 </div>
 
@@ -275,27 +408,47 @@ alt="Chair Hire">
 <!-- PRINTING -->
 <!-- ========================================= -->
 
-<section class="printing">
+<section
+class="printing"
+aria-label="Printing Services">
 
 <img
 src="images/printing-banner.jpg"
-alt="Printing Services">
+alt="Printing services coming soon"
+loading="lazy">
 
 </section>
-
 <!-- ========================================= -->
 <!-- FOOTER -->
 <!-- ========================================= -->
 
-<footer>
+<footer role="contentinfo">
 
 <h2>Contact Us</h2>
 
+<address style="font-style:normal;">
+
 <p>📍 Gqeberha, South Africa</p>
 
-<p>📞 079 962 4107</p>
+<p>
+📞
+<a
+href="tel:+27799624107"
+aria-label="Call Unathi's Reliable Catering Equipment">
+079 962 4107
+</a>
+</p>
 
-<p>✉ <a href="mailto:unathisatsha7@gmail.com">unathisatsha7@gmail.com</a></p></p>
+<p>
+✉
+<a
+href="mailto:unathisatsha7@gmail.com"
+aria-label="Email Unathi's Reliable Catering Equipment">
+unathisatsha7@gmail.com
+</a>
+</p>
+
+</address>
 
 <p>WhatsApp available for bookings.</p>
 
@@ -307,6 +460,8 @@ Actual equipment may vary slightly.
 </p>
 
 </footer>
+
+</main>
 
 </body>
 
